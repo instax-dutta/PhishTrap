@@ -4,7 +4,7 @@
 
 PhishTrap is a phishing URL detection dataset published on Hugging Face at `saidutta69/PhishTrap`. This repo holds the pipeline that builds and refreshes it: fetch from live threat feeds, extract 16 URL features, merge with the existing data, rebalance, split, validate, and upload.
 
-Last dataset refresh: 2026-12-05T06:21:19Z
+Last dataset refresh: 2026-12-06T06:05:40Z
 
 For feature definitions, data sources, splits, and usage examples, see the [dataset card on Hugging Face](https://huggingface.co/datasets/saidutta69/PhishTrap).
 
